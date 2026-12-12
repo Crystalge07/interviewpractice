@@ -1,0 +1,1 @@
+We run a set of servers and user sessions need to be assigned to them. To keep things balanced, each new session should go to whichever server is currently least loaded. Sessions also end, and we need to look up where a session lives and how loaded a server is. Design and build that component
